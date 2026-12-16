@@ -417,6 +417,32 @@
       "publicadaNoBanco": "2026-12-09",
       "conferidaEm": "2026-12-10",
       "uso": "hotlink da versão oferecida pela própria página (1170x700) — reaproveitada do registro de n20261210-1"
+    },
+    {
+      "materia": "n20261215-4",
+      "arquivo": "https://imagens.ebc.com.br/3FWq1riHzcUje1I44xpDMji5zHc=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9223.jpg?itok=9pIAKS04",
+      "origem": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+      "autor": "Fabio Rodrigues-Pozzebom",
+      "banco": "Agência Brasil",
+      "licenca": "Reprodução permitida com crédito ao fotógrafo e à Agência Brasil",
+      "licencaUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+      "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+      "publicadaNoBanco": "2023-04-11",
+      "conferidaEm": "2026-12-15",
+      "uso": "hotlink da versão oferecida pela própria página (1170x700)"
+    },
+    {
+      "materia": "s20261215-1",
+      "arquivo": "https://images.unsplash.com/photo-1742836531220-40e35e3f4d3f",
+      "origem": "https://unsplash.com/photos/paying-with-a-credit-card-at-a-register-6eHSVFEUq10",
+      "autor": "SumUp",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: SumUp/Unsplash",
+      "publicadaNoBanco": "2025-03-24",
+      "conferidaEm": "2026-12-15",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — reaproveitada de registro anterior (chamada); licença conferida no registro original"
     }
   ]
 }
