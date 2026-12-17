@@ -599,6 +599,45 @@
       "publicadaNoBanco": "2026-04-27",
       "conferidaEm": "2026-12-17",
       "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
+    },
+    {
+      "materia": "s20261217-1",
+      "arquivo": "https://images.unsplash.com/photo-1649209979970-f01d950cc5ed",
+      "origem": "https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-wooden-table-0rHxkbcvQAE",
+      "autor": "FIN",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: FIN/Unsplash",
+      "publicadaNoBanco": "2022-04-06",
+      "conferidaEm": "2026-11-25",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
+    },
+    {
+      "materia": "n20261217-6",
+      "arquivo": "https://imagens.ebc.com.br/QTJhOdQTmcJ_AKM-6tZTfFBsJJM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211140414_0352_d-7.jpg?itok=m2D1u0lV",
+      "origem": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+      "autor": "Rafa Neddermeyer",
+      "banco": "Agência Brasil",
+      "licenca": "Reprodução permitida com crédito ao fotógrafo e à Agência Brasil",
+      "licencaUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+      "credito": "Foto: Rafa Neddermeyer/Agência Brasil",
+      "publicadaNoBanco": "2026-12-11 (data da foto)",
+      "conferidaEm": "2026-12-17",
+      "uso": "hotlink da versão oferecida pela própria página (1170x700)"
+    },
+    {
+      "materia": "s20261217-2",
+      "arquivo": "https://images.unsplash.com/photo-1547306720-c3550ecab8b7",
+      "origem": "https://unsplash.com/photos/white-analog-wall-clock-with-white-wooden-frame-agJcKpk4XYc",
+      "autor": "Christin Hume",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: Christin Hume/Unsplash",
+      "publicadaNoBanco": "2019-01-12",
+      "conferidaEm": "2026-11-25",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
     }
   ]
 }
