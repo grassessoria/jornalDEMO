@@ -547,6 +547,58 @@
       "publicadaNoBanco": "2025-09-24",
       "conferidaEm": "2026-12-14",
       "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — reaproveitada de registro anterior; licença conferida no registro original"
+    },
+    {
+      "materia": "n20261217-1",
+      "arquivo": "https://images.unsplash.com/photo-1507560461415-997cd00bfd45",
+      "origem": "https://unsplash.com/photos/cardboard-lot-1PxGp8kkQyk",
+      "autor": "Jon Moore",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: Jon Moore/Unsplash",
+      "publicadaNoBanco": "2017-10-09",
+      "conferidaEm": "2026-12-17",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
+    },
+    {
+      "materia": "n20261217-2",
+      "arquivo": "https://images.pexels.com/photos/41001488/pexels-photo-41001488.jpeg",
+      "origem": "https://www.pexels.com/photo/tractors-on-coffee-farm-in-brazil-s-serra-negra-41001488/",
+      "autor": "Renato Demarchi",
+      "banco": "Pexels",
+      "licenca": "Pexels License",
+      "licencaUrl": "https://www.pexels.com/license/",
+      "credito": "Foto: Renato Demarchi/Pexels",
+      "publicadaNoBanco": "2026-11-14",
+      "conferidaEm": "2026-12-17",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
+    },
+    {
+      "materia": "n20261217-3",
+      "arquivo": "https://images.unsplash.com/photo-1762427907123-c7ab022a5de7",
+      "origem": "https://unsplash.com/photos/desk-with-papers-glasses-calculator-and-office-supplies-sW02MHv37yk",
+      "autor": "Cht Gsml",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: Cht Gsml/Unsplash",
+      "publicadaNoBanco": "2025-11-06",
+      "conferidaEm": "2026-12-16",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
+    },
+    {
+      "materia": "n20261217-4",
+      "arquivo": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d",
+      "origem": "https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8",
+      "autor": "Tasha Kostyuk",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: Tasha Kostyuk/Unsplash",
+      "publicadaNoBanco": "2026-04-27",
+      "conferidaEm": "2026-12-17",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px)"
     }
   ]
 }
