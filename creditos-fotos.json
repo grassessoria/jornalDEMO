@@ -768,6 +768,32 @@
       "publicadaNoBanco": "2020-05-26",
       "conferidaEm": "2026-12-30",
       "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — reaproveita, notícia de 30/12"
+    },
+    {
+      "materia": "n20261231-1",
+      "arquivo": "https://images.unsplash.com/photo-1742836531220-40e35e3f4d3f",
+      "origem": "https://unsplash.com/photos/paying-with-a-credit-card-at-a-register-6eHSVFEUq10",
+      "autor": "SumUp",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: SumUp/Unsplash",
+      "publicadaNoBanco": "2025-03-24",
+      "conferidaEm": "2026-12-31",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — manchete de 31/12/2026 (reaproveitada do registro)"
+    },
+    {
+      "materia": "n20261231-2",
+      "arquivo": "https://images.unsplash.com/photo-1772588627483-d036793569e8",
+      "origem": "https://unsplash.com/photos/tax-forms-and-calculator-on-a-desk-QDwagaLNco4",
+      "autor": "Kelly Sikkema",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: Kelly Sikkema/Unsplash",
+      "publicadaNoBanco": "2026-03-04",
+      "conferidaEm": "2026-12-31",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — chamada de 31/12/2026 (reaproveitada do registro)"
     }
   ]
 }
