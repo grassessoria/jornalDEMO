@@ -794,6 +794,19 @@
       "publicadaNoBanco": "2026-03-04",
       "conferidaEm": "2026-12-31",
       "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — chamada de 31/12/2026 (reaproveitada do registro)"
+    },
+    {
+      "materia": "n20261231-4",
+      "arquivo": "https://images.unsplash.com/photo-1507560461415-997cd00bfd45",
+      "origem": "https://unsplash.com/photos/cardboard-lot-1PxGp8kkQyk",
+      "autor": "Jon Moore",
+      "banco": "Unsplash",
+      "licenca": "Unsplash License",
+      "licencaUrl": "https://unsplash.com/license",
+      "credito": "Foto: Jon Moore/Unsplash",
+      "publicadaNoBanco": "2017-10-09",
+      "conferidaEm": "2026-12-31",
+      "uso": "hotlink redimensionado (WebP, 480/800/1200 px) — reaproveitada do registro de n20261217-1 (chamada de 31/12/2026); licença conferida no registro original"
     }
   ]
 }
